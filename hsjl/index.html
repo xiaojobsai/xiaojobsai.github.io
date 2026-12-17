@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>鼾声记录仪-醒来回听</title>
+<style>
+:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+p{color:var(--muted)} a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin:0}
+.app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
+.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+.app-desc{margin:28px 0 0;font-size:16px;color:var(--muted);white-space:pre-wrap}
+.app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.app-footer h2{font-size:16px;margin:0 0 8px}
+.app-footer p{margin:4px 0}
+.footer-links{margin-top:18px !important;font-size:14px}
+.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-links .sep{color:var(--muted);margin:0 10px}
+@media (max-width:640px){
+  .shot-grid{grid-template-columns:1fr;max-width:280px;margin:0 auto}
+}
+.app-store-link{color:inherit;text-decoration:none;cursor:pointer;display:block}
+h1 .app-store-link{display:inline}
+</style>
+</head>
+<body>
+<main>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" id="app-name-link" href="https://apps.apple.com/us/app/%E9%BC%BE%E5%A3%B0%E8%AE%B0%E5%BD%95%E4%BB%AA-%E9%86%92%E6%9D%A5%E5%9B%9E%E5%90%AC/id6831088496?uo=4" target="_blank" rel="noopener" aria-label="鼾声记录仪-醒来回听 App Store">
+    <img id="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/41/37/7141373d-2e9d-cf1c-f584-c20a6e5ed903/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="鼾声记录仪-醒来回听 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" id="app-name" href="https://apps.apple.com/us/app/%E9%BC%BE%E5%A3%B0%E8%AE%B0%E5%BD%95%E4%BB%AA-%E9%86%92%E6%9D%A5%E5%9B%9E%E5%90%AC/id6831088496?uo=4" target="_blank" rel="noopener">鼾声记录仪-醒来回听</a></h1>
+    <p class="meta" id="app-meta">枕边记下鼾声，醒来回听 · 版本 2.0 · 更新于 2026-11-13</p>
+  </div>
+</div>
+
+<div class="shot-grid" id="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/ec/b2/6becb27d-908d-24b8-6c9e-53bfeaff781f/01-record.png/320x480bb.jpg" alt="鼾声记录仪-醒来回听 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/fd/cb/f7fdcba2-d44f-25ad-93c2-16b419268377/02-review.png/320x480bb.jpg" alt="鼾声记录仪-醒来回听 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/3a/77/9a3a777d-6936-b1bd-3e97-e2d6f40f3b90/03-night.png/320x480bb.jpg" alt="鼾声记录仪-醒来回听 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+
+<p class="app-desc" id="app-desc">鼾声记录仪在你的手机上记一夜鼾声。手机放在枕边，它听一整夜，把成段的声音留下来。
+怎么记一夜
+
+睡前写下房间名。不同房间分开记。开始后的前 8 秒只用来听这间房的底噪，风扇和空调可以保持平时的状态。下次进入同一房间仍会重新听 8 秒，不会把旧底噪直接拿来用。
+
+手机放在枕边，麦克风朝向你，距离大约一臂，不要放进被子里。锁屏之后会继续听。整夜连续原声不保存，只留下被判定为声段的片段。一夜最多保留 40 段可回放原声，其余只留波形。
+
+开始前可以调整这些设置：
+
+· 延迟开始：躺好后再听，到点自动校准房间。
+· 声音试判：先哼一声，判定规则和整夜记录相同。
+· 灵敏度：灵敏会留下更轻的声音，稳妥只留明显高出底噪的段落。
+· 最短声段：短于设定时长的响动不记成鼾声。
+· 听哪些声音：可按胸鸣、常规或连鼻鸣选择范围。
+· 到点结束：到了设定时刻停止聆听，并提醒你保存。
+
+守夜时可以标咳嗽、说话、起身或其他。这些时刻写进夜账，用来和旁边的声段对照，不会被当成鼾声。
+
+醒来之后
+
+保存后会依次问醒来感觉（清爽、平常或发沉）、口干、头痛，以及旁边的人有没有被吵醒。
+
+点开一夜，可以回听留下原声的片段，把环境声剔出账，也可以改睡着窗口、当晚因素和手记。窗口外的声段不进入织法和静默。因素里有饮酒、仰卧、侧卧、鼻塞、晚咖啡、劳累、口呼吸、鼻贴，没有的可以自己写。
+
+五种织法按这一夜的间隔、时长和音色归纳，不是分数：
+
+· 静夜：几乎没有成段的鼾声。
+· 潮汐：间隔比较匀，铺在夜里。
+· 阵风：聚成一团，前后有长静默。
+· 低鸣：音色低，单段偏长。
+· 碎点：零星出现，间隔不齐。
+
+音色按频谱重心分成胸鸣、混响、鼻鸣。静默是窗口里没有成段声音的时间占比。
+
+和自己的夜对照
+
+有了几夜之后，可以把饮酒、仰卧、鼻塞或你自己写的因素，和你其他夜晚的静默中位数对照。样本不够就先不比。这不是疗效，也不是诊断。至少两夜时，还可以把两夜并排看。
+
+记录留在哪里
+
+夜账、片段和房间底噪只保存在这台手机上。没有账号，不上传，不接入广告或第三方统计。你可以导出文本，内容只交给系统分享里选中的应用。删除一段、删除一夜，或在「我的」里删除全部记录，都会从这台手机去掉。卸载应用也会删除本机记录。开发者没有副本，不能远程恢复。
+
+记录可能不完整。来电、其他应用占用麦克风、低电量、权限被关闭或系统打断，都可能让一夜出现空档。短于最短声段、或落在所选音色范围之外的声音，不会留下。</p>
+
+<div class="app-footer">
+  <h2 id="contact-title">联系我们</h2>
+  <p id="contact-sub">欢迎通过邮件与我们联系。</p>
+  <p><a href="mailto:xiaojobs@126.com">xiaojobs@126.com</a></p>
+  <p class="footer-links"><a id="link-privacy" href="https://xiwen-hansheng-privacy.surge.sh" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a id="link-support" href="https://xiwen-hansheng-support.surge.sh" target="_blank" rel="noopener">支持</a></p>
+</div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AR尺子-测距仪、测量工具</title>
+<style>
+:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+p{color:var(--muted)} a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin:0}
+.app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
+.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+.app-desc{margin:28px 0 0;font-size:16px;color:var(--muted);white-space:pre-wrap}
+.app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.app-footer h2{font-size:16px;margin:0 0 8px}
+.app-footer p{margin:4px 0}
+.footer-links{margin-top:18px !important;font-size:14px}
+.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-links .sep{color:var(--muted);margin:0 10px}
+@media (max-width:640px){
+  .shot-grid{grid-template-columns:1fr;max-width:280px;margin:0 auto}
+}
+.app-store-link{color:inherit;text-decoration:none;cursor:pointer;display:block}
+h1 .app-store-link{display:inline}
+</style>
+</head>
+<body>
+<main>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" id="app-name-link" href="https://apps.apple.com/cn/app/ar%E5%B0%BA%E5%AD%90-%E6%B5%8B%E8%B7%9D%E4%BB%AA-%E6%B5%8B%E9%87%8F%E5%B7%A5%E5%85%B7/id1557874480?uo=4" target="_blank" rel="noopener" aria-label="AR尺子-测距仪、测量工具 App Store">
+    <img id="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/79/ec/0b/79ec0b7c-1cd8-47d5-b589-c554eefa8db9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="AR尺子-测距仪、测量工具 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" id="app-name" href="https://apps.apple.com/cn/app/ar%E5%B0%BA%E5%AD%90-%E6%B5%8B%E8%B7%9D%E4%BB%AA-%E6%B5%8B%E9%87%8F%E5%B7%A5%E5%85%B7/id1557874480?uo=4" target="_blank" rel="noopener">AR尺子-测距仪、测量工具</a></h1>
+    <p class="meta" id="app-meta">专业精准测量工具 · 版本 1.4 · 更新于 2021-04-12</p>
+  </div>
+</div>
+
+<div class="shot-grid" id="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/c0/cf/10/c0cf1040-7f7c-8efd-c224-36f7b977025a/dd3ee546-c1d8-4752-9782-369aa9d565af_11.png/392x696bb.png" alt="AR尺子-测距仪、测量工具 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/da/9b/42/da9b4297-a847-ce68-b5a2-da2d55aec49f/1f53c8c1-5b95-4f99-8b14-4cdc306451c3_22.png/392x696bb.png" alt="AR尺子-测距仪、测量工具 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/e7/90/ad/e790ad66-4d02-5a78-510f-e98d9d5b8689/1d6d3696-72b8-4b9a-8998-f1d2ab7fc662_33.png/392x696bb.png" alt="AR尺子-测距仪、测量工具 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+
+<p class="app-desc" id="app-desc">一款实用的增强现实（AR）测量应用，基于最新的AR技术将你的iPhone或iPad镜头瞬间变成一把精准的量尺。它可以进行水平测量和垂直测量，测量物体的长度、角度、高度和面积。还可以通过相机拍照将测量结果保存在相册里。</p>
+
+<div class="app-footer">
+  <h2 id="contact-title">联系我们</h2>
+  <p id="contact-sub">欢迎通过邮件与我们联系。</p>
+  <p><a href="mailto:xiaojobs@126.com">xiaojobs@126.com</a></p>
+  <p class="footer-links"><a id="link-privacy" href="https://shimo.im/docs/qbNpbjH3HI8Tn0gZ/" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a id="link-support" href="https://shimo.im/docs/qbNpbjH3HI8Tn0gZ/" target="_blank" rel="noopener">支持</a></p>
+</div>
+
+</main>
+</body>
+</html>
