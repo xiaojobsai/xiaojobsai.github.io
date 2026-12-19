@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>定位修改器 · 技术支持</title>
+  <title data-lang="zh-Hans">定位修改器 · 技术支持</title>
+  <title data-lang="zh-Hant">定位修改器 · 技術支援</title>
+  <title data-lang="en">Location Editor · Support</title>
   <style>
     :root {
       --ink: #252c35;
@@ -48,7 +50,17 @@
 </style>
 </head>
 <body>
-  <main>
+  <div class="topbar">
+    <label class="lang-switch"><span aria-hidden="true">🌐</span>
+      <select id="lang-select" aria-label="语言 / 語言 / Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </div>
+
+  <main data-lang="zh-Hans">
     <div class="badge">定位修改器</div>
     <h1>技术支持</h1>
     <p class="lead">定位修改器是本机地点工具：在地图上任选位置，做成可分享的 Apple 地图地点卡片；给照片写入地理标签；查看当地天气、周边与路线；收藏坐标。无需注册账号，核心手账数据保存在本机。</p>
@@ -88,5 +100,118 @@
       <p><a href="./">应用详情</a></p>
     </section>
   </main>
+
+  <main data-lang="zh-Hant" hidden>
+    <div class="badge">定位修改器</div>
+    <h1>技術支援</h1>
+    <p class="lead">定位修改器是本機地點工具：在地圖上任選位置，做成可分享的 Apple 地圖地點卡片；為照片寫入地理標記；查看當地天氣、周邊與路線；收藏座標。無需註冊帳號，核心手帳資料儲存在本機。</p>
+
+    <section>
+      <h2>聯絡我們</h2>
+      <p>使用過程中如遇到問題，或需要提供意見，請透過以下方式聯絡：</p>
+      <p class="contact">電子郵件：<a href="mailto:xiaojobs@126.com?subject=%E5%AE%9A%E4%BD%8D%E4%BF%AE%E6%94%B9%E5%99%A8%E5%8F%8D%E9%A6%88">xiaojobs@126.com</a></p>
+      <p>也可以在 App 內開啟「設定 → 意見回饋」直接寄送電子郵件。</p>
+    </section>
+
+    <section>
+      <h2>常見問題</h2>
+      <dl>
+        <dt>這個 App 是做什麼的？</dt>
+        <dd>本機地點工具：地圖選點、分享 Apple 地圖地點卡片、照片地理打卡、查看選點天氣與周邊、收藏地點並規劃路線。</dd>
+        <dt>分享出去的是什麼？</dt>
+        <dd>是 Apple 地圖地點連結。對方開啟後看到的是你選的地點卡片，並不是你當下的即時位置。</dd>
+        <dt>會更改手機的系統定位嗎？</dt>
+        <dd>不會。本 App 不會更改 iOS 系統定位。</dd>
+        <dt>照片打卡會怎樣？</dt>
+        <dd>會把選取的地點印到照片上，並寫入地理資訊。寫入後會記入手帳，也可以儲存到系統相簿。</dd>
+        <dt>會員是什麼？</dt>
+        <dd>提供週會員、月會員、年會員，均含免費試用。部分進階功能（無限地點收藏、照片地理打卡儲存、未來 7 天天氣預報）需要開通會員；地圖瀏覽、座標查看與複製、地點搜尋、目前天氣、最多儲存 3 個地點等基本功能可免費使用。訂閱透過 Apple 管理，可隨時在系統訂閱設定中取消，也可以在 App 內「設定 → 會員 → 管理訂閱」或訂閱頁的「管理訂閱」進入。</dd>
+        <dt>資料會上傳嗎？</dt>
+        <dd>核心收藏和打卡照片儲存在本機。天氣是依座標查詢公開氣象服務。同意隱私權政策後，可能使用友盟做基本統計分析。</dd>
+        <dt>如何刪除我的資料？</dt>
+        <dd>開啟「設定 → 清除本機全部資料」。刪除 App 也會刪除這些本機檔案。</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>App 資訊</h2>
+      <p>名稱：定位修改器</p>
+      <p>隱私權政策：<a href="./privacy.html">https://xiaojobsai.github.io/xgdw/privacy.html</a></p>
+      <p>使用條款：<a href="./terms.html">https://xiaojobsai.github.io/xgdw/terms.html</a></p>
+      <p><a href="./">應用詳情</a></p>
+    </section>
+  </main>
+
+  <main data-lang="en" hidden>
+    <div class="badge">Location Editor</div>
+    <h1>Support</h1>
+    <p class="lead">Location Editor is an on-device place tool: pick any location on the map and turn it into a shareable Apple Maps place card, write location tags into photos, check local weather, nearby places, and routes, and save coordinates. No account is needed, and your core journal data stays on your device.</p>
+
+    <section>
+      <h2>Contact Us</h2>
+      <p>If you run into a problem or have feedback, please contact us:</p>
+      <p class="contact">Email: <a href="mailto:xiaojobs@126.com?subject=%E5%AE%9A%E4%BD%8D%E4%BF%AE%E6%94%B9%E5%99%A8%E5%8F%8D%E9%A6%88">xiaojobs@126.com</a></p>
+      <p>You can also open Settings → Feedback in the app to send an email directly.</p>
+    </section>
+
+    <section>
+      <h2>FAQ</h2>
+      <dl>
+        <dt>What does this app do?</dt>
+        <dd>It’s an on-device place tool: pick places on the map, share Apple Maps place cards, check in to places with photos, view weather and nearby places for the selected place, save places, and plan routes.</dd>
+        <dt>What gets shared?</dt>
+        <dd>An Apple Maps place link. When the other person opens it, they see the card for the place you selected, not your current live location.</dd>
+        <dt>Does it change my iPhone’s system location?</dt>
+        <dd>No. This app does not change your iOS system location.</dd>
+        <dt>What does Photo Check-in do?</dt>
+        <dd>It stamps the selected place on the photo and writes the location data into it. Afterwards it’s added to your journal, and you can also save it to Photos.</dd>
+        <dt>What is membership?</dt>
+        <dd>Weekly, monthly, and yearly memberships are available, each with a free trial. Some advanced features (unlimited saved places, saving photo geotags, and the 7-day weather forecast) require membership. Basic features such as browsing the map, viewing and copying coordinates, searching for places, current weather, and saving up to 3 places are free. Subscriptions are managed through Apple and can be cancelled at any time in the system subscription settings, or from Settings → Membership → Manage Subscription in the app or “Manage Subscription” on the subscription page.</dd>
+        <dt>Is my data uploaded?</dt>
+        <dd>Saved places and check-in photos are stored on your device. Weather is looked up by coordinates from a public weather service. After you agree to the Privacy Policy, Umeng may be used for basic analytics.</dd>
+        <dt>How do I delete my data?</dt>
+        <dd>Go to Settings → Delete All Local Data. Deleting the app also removes these local files.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>App Information</h2>
+      <p>Name: Location Editor</p>
+      <p>Privacy Policy: <a href="./privacy.html">https://xiaojobsai.github.io/xgdw/privacy.html</a></p>
+      <p>Terms of Use: <a href="./terms.html">https://xiaojobsai.github.io/xgdw/terms.html</a></p>
+      <p><a href="./">App Details</a></p>
+    </section>
+  </main>
+
+  <script>
+  (function () {
+    var KEY = 'xgdw.lang';
+    var LANGS = ['zh-Hans', 'zh-Hant', 'en'];
+    var HTML_LANG = { 'zh-Hans': 'zh-Hans', 'zh-Hant': 'zh-Hant', 'en': 'en' };
+    function stored() {
+      try { return localStorage.getItem(KEY); } catch (e) { return null; }
+    }
+    function save(v) {
+      try { localStorage.setItem(KEY, v); } catch (e) {}
+    }
+    function apply(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'zh-Hans';
+      var blocks = document.querySelectorAll('[data-lang]');
+      for (var i = 0; i < blocks.length; i++) {
+        blocks[i].hidden = blocks[i].getAttribute('data-lang') !== lang;
+      }
+      document.documentElement.lang = HTML_LANG[lang];
+      var sel = document.getElementById('lang-select');
+      if (sel) sel.value = lang;
+      var t = document.querySelector('title[data-lang="' + lang + '"]');
+      if (t) document.title = t.textContent;
+    }
+    var sel = document.getElementById('lang-select');
+    if (sel) sel.addEventListener('change', function () { save(sel.value); apply(sel.value); });
+    window.addEventListener('storage', function (e) { if (e.key === KEY) apply(stored()); });
+    window.addEventListener('pageshow', function () { apply(stored()); });
+    apply(stored());
+  })();
+  <\/script>
 </body>
 </html>

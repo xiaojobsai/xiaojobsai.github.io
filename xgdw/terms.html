@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>定位修改器 · 使用条款</title>
+  <title data-lang="zh-Hans">定位修改器 · 使用条款</title>
+  <title data-lang="zh-Hant">定位修改器 · 使用條款</title>
+  <title data-lang="en">Location Editor · Terms of Use</title>
   <style>
     :root {
       --ink: #252c35;
@@ -48,7 +50,17 @@
 </style>
 </head>
 <body>
-  <main>
+  <div class="topbar">
+    <label class="lang-switch"><span aria-hidden="true">🌐</span>
+      <select id="lang-select" aria-label="语言 / 語言 / Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </div>
+
+  <main data-lang="zh-Hans">
     <div class="badge">定位修改器</div>
     <h1>使用条款</h1>
     <p class="updated">最后更新日期：2026年12月17日</p>
@@ -80,5 +92,102 @@
     </article>
     <footer>相关页面：<a href="./privacy.html">隐私政策</a> · <a href="./support.html">技术支持</a> · <a href="./">应用详情</a></footer>
   </main>
+
+  <main data-lang="zh-Hant" hidden>
+    <div class="badge">定位修改器</div>
+    <h1>使用條款</h1>
+    <p class="updated">最後更新日期：2026年12月17日</p>
+    <article>
+      <h2>1. 服務內容</h2>
+      <p>定位修改器提供地圖選點、地點搜尋、地點卡片分享、照片打卡、本機收藏、天氣與周邊查看，以及到選點的路線規劃。所有核心資料都儲存在你的裝置上。本 App 不會更改手機的系統定位。</p>
+
+      <h2>2. 會員與自動續訂</h2>
+      <p>定位修改器提供自動續訂訂閱。部分進階功能（無限地點收藏、照片地理打卡儲存、未來 7 天天氣預報）透過自動續訂訂閱解鎖；地圖瀏覽、座標查看與複製、地點搜尋、目前天氣、最多儲存 3 個地點、查看歷史與詳情等基本功能可免費使用。訂閱包括週會員、月會員、年會員，並可能提供免費試用。費用透過你的 Apple ID 帳號支付，購買確認後會計入 Apple ID。除非在目前週期結束前至少 24 小時關閉自動續訂，否則訂閱將自動續訂，並在目前週期結束前 24 小時內向你的 Apple ID 收取續訂費用。你可以隨時在 iOS「設定 → Apple 帳號 → 訂閱項目」中管理或取消訂閱，也可以在 App 內「設定 → 會員 → 管理訂閱」或訂閱頁的「管理訂閱」進入。你也可以在 App 內回復購買。實際價格以 App Store 顯示為準。</p>
+
+      <h2>3. 允許的使用</h2>
+      <p>你可以將本 App 用於旅行規劃、地點記錄、為照片寫入地理標記、學習地理座標和個人備忘。你應遵守當地法律法規。</p>
+
+      <h2>4. 禁止的使用</h2>
+      <p>不得將本 App 用於偽造身分、欺騙其他 App 或服務、規避平台規則，或任何違法用途。</p>
+
+      <h2>5. 地圖與第三方</h2>
+      <p>地圖資料來自 Apple Maps。天氣和海拔來自 Open-Meteo。同意隱私權政策後，統計分析可能使用友盟。付款與訂閱由 Apple 處理。其可用性與準確性由各服務方負責。開啟「地圖」App 規劃導航時，適用 Apple 地圖條款。</p>
+
+      <h2>6. 免責聲明</h2>
+      <p>地點名稱、地址、路線和天氣可能不準確或不完整。請以現場情況和官方資訊為準。開發者對你因依賴上述資訊而造成的損失不負責任。</p>
+
+      <h2>7. 變更</h2>
+      <p>我們可能更新本條款。更新後繼續使用即視為接受修訂。</p>
+
+      <h2>8. 聯絡我們</h2>
+      <p>意見與申訴請透過 App 內「設定 → 意見回饋」提交，或寄送電子郵件至 <a href="mailto:xiaojobs@126.com">xiaojobs@126.com</a>。</p>
+      <p>另可參閱 Apple 標準使用者授權合約：<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a>。</p>
+    </article>
+    <footer>相關頁面：<a href="./privacy.html">隱私權政策</a> · <a href="./support.html">技術支援</a> · <a href="./">應用詳情</a></footer>
+  </main>
+
+  <main data-lang="en" hidden>
+    <div class="badge">Location Editor</div>
+    <h1>Terms of Use</h1>
+    <p class="updated">Last updated: December 17, 2026</p>
+    <article>
+      <h2>1. The Service</h2>
+      <p>Location Editor lets you pick places on the map, search for places, share place cards, check in with photos, save places on your device, view weather and nearby places, and plan a route to the selected place. All core data is stored on your device. This app does not change your iPhone’s system location.</p>
+
+      <h2>2. Membership and Auto-Renewal</h2>
+      <p>Location Editor offers auto-renewing subscriptions. Some advanced features (unlimited saved places, saving photo geotags, and the 7-day weather forecast) are unlocked with an auto-renewing subscription. Basic features such as browsing the map, viewing and copying coordinates, searching for places, current weather, saving up to 3 places, and viewing history and details are free. Subscriptions include weekly, monthly, and yearly memberships, and may include a free trial. Payment is charged to your Apple ID account and applied to your Apple ID when the purchase is confirmed. Unless auto-renewal is turned off at least 24 hours before the end of the current period, the subscription renews automatically, and your Apple ID is charged for renewal within 24 hours before the end of the current period. You can manage or cancel your subscription at any time in iOS Settings → Apple Account → Subscriptions, or from Settings → Membership → Manage Subscription in the app or “Manage Subscription” on the subscription page. You can also restore purchases in the app. Prices are as shown on the App Store.</p>
+
+      <h2>3. Permitted Use</h2>
+      <p>You may use this app for trip planning, keeping track of places, writing location tags into photos, learning about geographic coordinates, and personal notes. You must comply with local laws and regulations.</p>
+
+      <h2>4. Prohibited Use</h2>
+      <p>You may not use this app to fake an identity, deceive other apps or services, evade platform rules, or for any unlawful purpose.</p>
+
+      <h2>5. Maps and Third Parties</h2>
+      <p>Map data comes from Apple Maps. Weather and elevation come from Open-Meteo. After you agree to the Privacy Policy, analytics may use Umeng. Payments and subscriptions are handled by Apple. Their availability and accuracy are the responsibility of their providers. When you open the Maps app to plan navigation, Apple Maps terms apply.</p>
+
+      <h2>6. Disclaimer</h2>
+      <p>Place names, addresses, routes, and weather may be inaccurate or incomplete. Please rely on on-site conditions and official information. The developer is not liable for losses caused by relying on such information.</p>
+
+      <h2>7. Changes</h2>
+      <p>We may update these terms. Continued use after an update means you accept the changes.</p>
+
+      <h2>8. Contact</h2>
+      <p>For feedback or complaints, use Settings → Feedback in the app, or email <a href="mailto:xiaojobs@126.com">xiaojobs@126.com</a>.</p>
+      <p>See also Apple’s Standard End User License Agreement: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a>.</p>
+    </article>
+    <footer>Related pages: <a href="./privacy.html">Privacy Policy</a> · <a href="./support.html">Support</a> · <a href="./">App Details</a></footer>
+  </main>
+
+  <script>
+  (function () {
+    var KEY = 'xgdw.lang';
+    var LANGS = ['zh-Hans', 'zh-Hant', 'en'];
+    var HTML_LANG = { 'zh-Hans': 'zh-Hans', 'zh-Hant': 'zh-Hant', 'en': 'en' };
+    function stored() {
+      try { return localStorage.getItem(KEY); } catch (e) { return null; }
+    }
+    function save(v) {
+      try { localStorage.setItem(KEY, v); } catch (e) {}
+    }
+    function apply(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'zh-Hans';
+      var blocks = document.querySelectorAll('[data-lang]');
+      for (var i = 0; i < blocks.length; i++) {
+        blocks[i].hidden = blocks[i].getAttribute('data-lang') !== lang;
+      }
+      document.documentElement.lang = HTML_LANG[lang];
+      var sel = document.getElementById('lang-select');
+      if (sel) sel.value = lang;
+      var t = document.querySelector('title[data-lang="' + lang + '"]');
+      if (t) document.title = t.textContent;
+    }
+    var sel = document.getElementById('lang-select');
+    if (sel) sel.addEventListener('change', function () { save(sel.value); apply(sel.value); });
+    window.addEventListener('storage', function (e) { if (e.key === KEY) apply(stored()); });
+    window.addEventListener('pageshow', function () { apply(stored()); });
+    apply(stored());
+  })();
+  <\/script>
 </body>
 </html>
