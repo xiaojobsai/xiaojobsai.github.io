@@ -3,9 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-lang="zh-Hans">定位修改器 · 隐私政策</title>
-  <title data-lang="zh-Hant">定位修改器 · 隱私權政策</title>
-  <title data-lang="en">Location Editor · Privacy Policy</title>
+  <title>定位修改器 · 隐私政策</title>
   <style>
     :root {
       --ink: #252c35;
@@ -185,6 +183,7 @@
 
   <script>
   (function () {
+    var TITLES = {"zh-Hans": "定位修改器 · 隐私政策", "zh-Hant": "定位修改器 · 隱私權政策", "en": "Location Editor · Privacy Policy"};
     var KEY = 'xgdw.lang';
     var LANGS = ['zh-Hans', 'zh-Hant', 'en'];
     var HTML_LANG = { 'zh-Hans': 'zh-Hans', 'zh-Hant': 'zh-Hant', 'en': 'en' };
@@ -203,8 +202,7 @@
       document.documentElement.lang = HTML_LANG[lang];
       var sel = document.getElementById('lang-select');
       if (sel) sel.value = lang;
-      var t = document.querySelector('title[data-lang="' + lang + '"]');
-      if (t) document.title = t.textContent;
+      document.title = TITLES[lang];
     }
     var sel = document.getElementById('lang-select');
     if (sel) sel.addEventListener('change', function () { save(sel.value); apply(sel.value); });
